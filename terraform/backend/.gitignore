@@ -1,0 +1,19 @@
+# Terraform-Arbeitsverzeichnisse
+.terraform/
+
+# Terraform-State und Backups
+*.tfstate
+*.tfstate.*
+
+# Gespeicherte Plans
+*.tfplan
+
+# Zugangsdaten
+clouds.yaml
+*.tfvars
+*.tfvars.json
+state-backup.json
+
+# Crash-Logs
+crash.log
+crash.*.log
